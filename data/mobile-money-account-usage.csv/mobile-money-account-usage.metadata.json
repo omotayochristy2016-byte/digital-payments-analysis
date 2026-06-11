@@ -1,0 +1,41 @@
+{
+  "chart": {
+    "title": "Share of people using mobile money accounts",
+    "subtitle": "Share of respondents who report personally using a mobile money service in the past year.",
+    "citation": "World Bank (2021)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/mobile-money-account-usage?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "India",
+      "Brazil",
+      "Bangladesh",
+      "Philippines",
+      "Kenya",
+      "Uganda",
+      "Zimbabwe",
+      "Gabon",
+      "Thailand",
+      "Ghana",
+      "Mongolia"
+    ]
+  },
+  "columns": {
+    "Mobile money account (% age 15+)": {
+      "titleShort": "Share of people aged 15+ using a mobile money account",
+      "titleLong": "Share of people aged 15+ using a mobile money account",
+      "descriptionShort": "The percentage of respondents who report personally using a mobile money service in the past year.",
+      "shortUnit": "%",
+      "unit": "%",
+      "timespan": "2014-2022",
+      "type": "Numeric",
+      "owidVariableId": 1033768,
+      "shortName": "mobile_money_account__pct_age_15plus",
+      "lastUpdated": "2025-05-21",
+      "nextUpdate": "2026-06-27",
+      "citationShort": "World Bank (2021) – with minor processing by Our World in Data",
+      "citationLong": "World Bank (2021) – with minor processing by Our World in Data. “Share of people aged 15+ using a mobile money account” [dataset]. World Bank, “The Global Findex Database” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1033768.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-05-27",
+  "activeFilters": {}
+}
